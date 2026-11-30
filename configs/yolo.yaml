@@ -1,0 +1,9 @@
+# DeepForge config — Owner: Adarsh Kumar
+model: yolo
+num_classes: 20
+epochs: 20
+batch_size: 16
+lr: 0.001
+weight_decay: 0.05
+seed: 42
+checkpoint_dir: checkpoints

@@ -1,0 +1,11 @@
+# DeepForge — Owner: Adarsh Kumar
+services:
+  api:
+    build: .
+    ports: ["8000:8000"]
+    volumes: ["./checkpoints:/app/checkpoints"]
+  dashboard:
+    build: .
+    command: ["streamlit", "run", "frontend/dashboard.py", "--server.port=8501", "--server.address=0.0.0.0"]
+    ports: ["8501:8501"]
+    volumes: ["./checkpoints:/app/checkpoints"]

@@ -1,0 +1,9 @@
+# DeepForge config — Owner: Adarsh Kumar
+model: ner
+num_classes: 9
+epochs: 5
+batch_size: 16
+lr: 2e-05
+weight_decay: 0.05
+seed: 42
+checkpoint_dir: checkpoints

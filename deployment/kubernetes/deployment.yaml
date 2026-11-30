@@ -1,0 +1,14 @@
+# DeepForge K8s — Owner: Adarsh Kumar
+apiVersion: apps/v1
+kind: Deployment
+metadata: {name: deepforge-api}
+spec:
+  replicas: 2
+  selector: {matchLabels: {app: deepforge}}
+  template:
+    metadata: {labels: {app: deepforge}}
+    spec:
+      containers:
+      - name: api
+        image: deepforge:latest
+        ports: [{containerPort: 8000}]
