@@ -3,13 +3,14 @@ __pycache__/
 .venv/
 venv/
 .env
-checkpoints/
+/checkpoints/
 *.pth
 *.pt
-data/
-runs/
+/data/
+/runs/
 wandb/
 .DS_Store
 .pytest_cache/
 dist/
 build/
+*.egg-info/

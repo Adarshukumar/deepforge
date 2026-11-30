@@ -1,3 +1,3 @@
 """Diffusion. Owner: Adarsh Kumar."""
-from .diffusion import DiffusionModel, UNet as DiffusionUNet
+from .diffusion import DiffusionModel, DiffusionUNet
 __all__ = ["DiffusionModel","DiffusionUNet"]
